@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soft Girl Productivity</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Playfair Display + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ✨ HERO SECTION -->
+  <header class="hero fade-in">
+    <div class="hero-deco hero-deco--1"></div>
+    <div class="hero-deco hero-deco--2"></div>
+    <div class="hero-inner">
+      <span class="hero-tag">🌸 your soft space</span>
+      <h1 class="hero-title">Soft Girl <em>Productivity</em></h1>
+      <p class="hero-subtitle">Building my dream life gently.</p>
+    </div>
+  </header>
+
+  <!-- 📦 MAIN CONTENT GRID -->
+  <main class="dashboard">
+
+    <!-- 💭 DAILY INTENTIONS -->
+    <section class="card fade-in" id="intentions-section">
+      <div class="card-header">
+        <span class="card-icon">🕊️</span>
+        <h2 class="card-title">Daily Intention</h2>
+      </div>
+      <p class="card-desc">Set the tone for your day with a gentle focus.</p>
+      <div class="input-row">
+        <input
+          type="text"
+          id="intention-input"
+          class="soft-input"
+          placeholder="Today I choose to focus on…"
+          maxlength="120"
+        />
+        <button class="btn-accent" id="save-intention-btn">Save</button>
+      </div>
+      <!-- Saved intention display -->
+      <div id="intention-display" class="intention-display hidden">
+        <span class="intention-label">Today's focus ✨</span>
+        <p id="intention-text"></p>
+      </div>
+    </section>
+
+    <!-- ✅ TO-DO LIST -->
+    <section class="card fade-in" id="todo-section">
+      <div class="card-header">
+        <span class="card-icon">📋</span>
+        <h2 class="card-title">To-Do List</h2>
+      </div>
+      <p class="card-desc">Check things off gently, one step at a time.</p>
+      <div class="input-row">
+        <input
+          type="text"
+          id="todo-input"
+          class="soft-input"
+          placeholder="Add a new task…"
+          maxlength="80"
+        />
+        <button class="btn-accent" id="add-todo-btn">Add</button>
+      </div>
+      <ul class="todo-list" id="todo-list">
+        <!-- Tasks injected by JS -->
+      </ul>
+    </section>
+
+    <!-- 💆 SELF-CARE TRACKER -->
+    <section class="card fade-in" id="selfcare-section">
+      <div class="card-header">
+        <span class="card-icon">🌷</span>
+        <h2 class="card-title">Self-Care Tracker</h2>
+      </div>
+      <p class="card-desc">Small acts of love toward yourself, every day.</p>
+      <div class="selfcare-grid">
+        <!-- Each button has a data-key for localStorage -->
+        <button class="selfcare-btn" data-key="water">💧 Drank water</button>
+        <button class="selfcare-btn" data-key="study">📚 Studied</button>
+        <button class="selfcare-btn" data-key="walk">🌿 Walked</button>
+        <button class="selfcare-btn" data-key="peace">🧠 Protected my peace</button>
+      </div>
+    </section>
+
+    <!-- 💬 AFFIRMATION GENERATOR -->
+    <section class="card fade-in" id="affirmation-section">
+      <div class="card-header">
+        <span class="card-icon">💗</span>
+        <h2 class="card-title">Affirmation</h2>
+      </div>
+      <p class="card-desc">A gentle reminder just for you.</p>
+      <div class="affirmation-box">
+        <p id="affirmation-text" class="affirmation-text">Click below for your daily affirmation ✨</p>
+      </div>
+      <button class="btn-accent btn-full" id="new-affirmation-btn">New Affirmation 🌸</button>
+    </section>
+
+    <!-- 🎯 GOALS SECTION -->
+    <section class="card card--wide fade-in" id="goals-section">
+      <div class="card-header">
+        <span class="card-icon">🌙</span>
+        <h2 class="card-title">My Goals</h2>
+      </div>
+      <p class="card-desc">Dream big, start small, stay soft.</p>
+      <div class="goals-grid">
+        <div class="goal-col">
+          <label class="goal-label" for="short-goals">🌱 Short Term Goals</label>
+          <textarea
+            id="short-goals"
+            class="soft-textarea"
+            placeholder="What do you want to achieve soon?&#10;&#10;e.g. Read 2 books this month…"
+            rows="6"
+          ></textarea>
+        </div>
+        <div class="goal-col">
+          <label class="goal-label" for="long-goals">🌟 Long Term Goals</label>
+          <textarea
+            id="long-goals"
+            class="soft-textarea"
+            placeholder="What does your dream life look like?&#10;&#10;e.g. Build a business I love…"
+            rows="6"
+          ></textarea>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 🌸 FOOTER -->
+  <footer class="footer fade-in">
+    <p>Made with love & soft energy 🌸 You're doing amazing.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
